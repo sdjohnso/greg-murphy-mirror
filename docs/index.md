@@ -1,6 +1,6 @@
 # Rep. Greg Murphy Congressional Dashboard
 
-*Data updated: 2026-11-24*
+*Data updated: 2026-11-25*
 
 ## Representative Profile
 
