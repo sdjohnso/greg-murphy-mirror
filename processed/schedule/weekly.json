@@ -1,107 +1,93 @@
 {
-  "generated_at": "2026-11-27T19:51:50.324460",
+  "generated_at": "2026-11-28T18:46:02.424209",
   "week_of": "2026-11-23",
   "days": [
     {
-      "day": "Tuesday",
-      "date": "2026-11-17",
+      "day": "Monday",
+      "date": "2026-11-30",
       "bills": [
         {
-          "bill_id": "H.R. 7954",
-          "title": "Don Young Doug LaMalfa Indian Buffalo Management Act",
+          "bill_id": "H.R. 1669",
+          "title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program",
           "procedure": "suspension",
-          "sponsor": "Rep. Hurd / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7954"
+          "sponsor": "Rep. Cohen / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1669"
         },
         {
-          "bill_id": "H.R. 8195",
-          "title": "Responsible Cormorant Management and Control Act of 2026",
+          "bill_id": "H.R. 1520",
+          "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Walberg / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8195"
+          "sponsor": "Rep. Cammack / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1520"
         },
         {
-          "bill_id": "H.R. 8483",
-          "title": "Barona Group of Capitan Grande Band of Mission Indians Land Transfer Act of 2026",
+          "bill_id": "H.R. 2332",
+          "title": "SHARE Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Issa / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8483"
+          "sponsor": "Rep. Mann / Education and Workforce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
         },
         {
-          "bill_id": "H.R. 9600",
-          "title": "Common Sense 250 Act of 2026",
+          "bill_id": "H.R. 4624",
+          "title": "Muhammad Ali American Boxing Revival Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Raskin / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9600"
+          "sponsor": "Rep. Jack / Education and Workforce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
         },
         {
-          "bill_id": "H.R. 10136",
-          "title": "Crossett Experimental Forest Act of 2026",
+          "bill_id": "H.R. 3100",
+          "title": "CHILD Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Westerman / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10136"
-        },
-        {
-          "bill_id": "H.R. 9640",
-          "title": "Earth MRI Reauthorization Act of 2026",
-          "procedure": "suspension",
-          "sponsor": "Rep. Wittman / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9640"
-        },
-        {
-          "bill_id": "H.R. 9785",
-          "title": "South Dakota Water Feasibility Studies Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Johnson (SD",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9785"
-        },
-        {
-          "bill_id": "H.R. 9269",
-          "title": "Renewing the African American Civil Rights Network Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Clyburn / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9269"
-        },
-        {
-          "bill_id": "H.R. 2400",
-          "title": "Pit River Land Transfer Act of 2026",
-          "procedure": "suspension",
-          "sponsor": "Rep. LaMalfa / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2400"
-        },
-        {
-          "bill_id": "H.R. 7254",
-          "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Huffman / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7254"
+          "sponsor": "Rep. Fry / Judiciary Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3100"
         }
       ]
     },
     {
-      "day": "Wednesday",
-      "date": "2026-11-18",
+      "day": "Tuesday",
+      "date": "2026-12-01",
       "bills": [
         {
-          "bill_id": "H.R. 5490",
-          "title": "Dismantle Foreign Scam Syndicates Act",
+          "bill_id": "H.R. 9503",
+          "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Shreve / Foreign Affairs Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5490"
+          "sponsor": "Rep. Rutherford / Judiciary Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9503"
         },
         {
-          "bill_id": "H.R. 4464",
-          "title": "Preventive Health Savings Act",
+          "bill_id": "H.R. 3514",
+          "title": "Improving Seniors\u2019 Timely Access to Care Act of 2025",
           "procedure": "suspension",
-          "sponsor": "Rep. Obernolte / Budget Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4464"
+          "sponsor": "Rep. Kelly (PA",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3514"
         },
         {
-          "bill_id": "H.R. 7934",
-          "title": "Settlement Agreement Information Database Act of 2026",
+          "bill_id": "H.R. 4382",
+          "title": "America\u2019s Olympic and Paralympic Games Commemorative Coins Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Palmer / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7934"
+          "sponsor": "Rep. Sherman / Financial Services Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4382"
+        },
+        {
+          "bill_id": "H.R. 1628",
+          "title": "761st Tank Battalion Congressional Gold Medal Act",
+          "procedure": "suspension",
+          "sponsor": "Rep. Palmer / Financial Services Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1628"
+        },
+        {
+          "bill_id": "H.R. 4449",
+          "title": "Advocating for Small Business Act",
+          "procedure": "suspension",
+          "sponsor": "Rep. Gonzalez / Financial Services Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4449"
+        },
+        {
+          "bill_id": "H.R. 2347",
+          "title": "Bipartisan American Affordability and Jobs Act of 2026",
+          "procedure": "rule",
+          "sponsor": "Rep. Smucker / Natural Resources Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
         },
         {
           "bill_id": "H.R. 5267",
@@ -116,6 +102,13 @@
           "procedure": "rule",
           "sponsor": "Rep. Kiley / Education and Workforce Committee",
           "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3495"
+        },
+        {
+          "bill_id": "H.R. 11142",
+          "title": "Stop Insider Trading Act",
+          "procedure": "rule",
+          "sponsor": "Rep. Steil / House Administration Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11142"
         }
       ]
     }
