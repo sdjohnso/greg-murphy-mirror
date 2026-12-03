@@ -1,13 +1,18 @@
 # Recent Votes (Last 30 Days)
 
-*19 votes in the last 30 days*
+*24 votes in the last 30 days*
 
 | Date | Roll | Legislation | Result | Murphy | With Party |
 |------|------|-------------|--------|--------|------------|
-| Dec 01, 2026 | 333 | None None | Passed | Yea | Yes |
-| Dec 01, 2026 | 332 | None None | Passed | Yea | Yes |
-| Dec 01, 2026 | 331 | None None | Passed | Aye | Yes |
-| Dec 01, 2026 | 330 | None None | Passed | Yea | Yes |
+| Dec 02, 2026 | 338 | HR 4382 | Passed | Yea | Yes |
+| Dec 02, 2026 | 337 | HR 5267 | Passed | Yea | Yes |
+| Dec 02, 2026 | 336 | HRES 1679 | Passed | Aye | Yes |
+| Dec 02, 2026 | 335 | HRES 1679 | Passed | Yea | Yes |
+| Dec 02, 2026 | 334 | S 162 | Passed | Yea | Yes |
+| Dec 01, 2026 | 333 | HR 185 | Passed | Yea | Yes |
+| Dec 01, 2026 | 332 | HR 2347 | Passed | Yea | Yes |
+| Dec 01, 2026 | 331 | HRES 1678 | Passed | Aye | Yes |
+| Dec 01, 2026 | 330 | HRES 1678 | Passed | Yea | Yes |
 | Nov 30, 2026 | 329 | HR 3100 | Passed | Yea | Yes |
 | Nov 30, 2026 | 328 | S 4394 | Passed | Yea | Yes |
 | Nov 19, 2026 | 327 | HR 4464 | Passed | Yea | Yes |

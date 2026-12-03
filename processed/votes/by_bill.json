@@ -4378,7 +4378,7 @@
     "legislation_url": "https://www.congress.gov/bill/118/senate-joint-resolution/24"
   },
   "HR-185": {
-    "vote_count": 2,
+    "vote_count": 3,
     "consistent": false,
     "votes": [
       {
@@ -4400,6 +4400,16 @@
         "murphy_vote": "Yea",
         "voted_with_party": true,
         "legislation_url": "https://www.congress.gov/bill/118/house-bill/185"
+      },
+      {
+        "roll_number": 333,
+        "congress": 119,
+        "date": "2026-12-01T18:00:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-bill/185"
       }
     ],
     "legislation_url": "https://www.congress.gov/bill/118/house-bill/185"
@@ -13275,6 +13285,50 @@
     ],
     "legislation_url": "https://www.congress.gov/bill/119/house-bill/3100"
   },
+  "HR-5267": {
+    "vote_count": 1,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 337,
+        "congress": 119,
+        "date": "2026-12-02T16:08:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-bill/5267"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/5267"
+  },
+  "HRES-1678": {
+    "vote_count": 2,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 330,
+        "congress": 119,
+        "date": "2026-12-01T13:58:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1678"
+      },
+      {
+        "roll_number": 331,
+        "congress": 119,
+        "date": "2026-12-01T14:07:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Aye",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1678"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1678"
+  },
   "HR-4464": {
     "vote_count": 1,
     "consistent": true,
@@ -13308,6 +13362,23 @@
       }
     ],
     "legislation_url": "https://www.congress.gov/bill/119/house-bill/9640"
+  },
+  "S-162": {
+    "vote_count": 1,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 334,
+        "congress": 119,
+        "date": "2026-12-02T14:44:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/senate-bill/162"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/162"
   },
   "HR-8483": {
     "vote_count": 1,
@@ -13369,6 +13440,67 @@
       }
     ],
     "legislation_url": "https://www.congress.gov/bill/119/senate-bill/4394"
+  },
+  "HR-2347": {
+    "vote_count": 1,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 332,
+        "congress": 119,
+        "date": "2026-12-01T17:53:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-bill/2347"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/2347"
+  },
+  "HRES-1679": {
+    "vote_count": 2,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 335,
+        "congress": 119,
+        "date": "2026-12-02T14:53:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1679"
+      },
+      {
+        "roll_number": 336,
+        "congress": 119,
+        "date": "2026-12-02T15:02:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Aye",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1679"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1679"
+  },
+  "HR-4382": {
+    "vote_count": 1,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 338,
+        "congress": 119,
+        "date": "2026-12-02T16:17:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Yea",
+        "voted_with_party": true,
+        "legislation_url": "https://www.congress.gov/bill/119/house-bill/4382"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/4382"
   },
   "HR-3391": {
     "vote_count": 1,

@@ -212,6 +212,19 @@ This page shows bills that received multiple votes (amendments, recommit motions
 | Sep 11, 2025 | 263 | Vote | Failed | Nay |
 
 
+## HR-185
+
+**Votes:** 3 | **Consistency:** **Inconsistent**
+
+[View on Congress.gov](https://www.congress.gov/bill/118/house-bill/185)
+
+| Date | Roll | Question | Result | Murphy |
+|------|------|----------|--------|--------|
+| Feb 08, 2023 | 115 | Vote | Failed | No |
+| Feb 08, 2023 | 116 | Vote | Passed | Yea |
+| Dec 01, 2026 | 333 | Vote | Passed | Yea |
+
+
 ## HR-5371
 
 **Votes:** 3 | **Consistency:** **Inconsistent**
@@ -391,18 +404,6 @@ This page shows bills that received multiple votes (amendments, recommit motions
 |------|------|----------|--------|--------|
 | Jul 13, 2023 | 295 | Vote | Passed | Yea |
 | Jul 13, 2023 | 296 | Vote | Passed | Aye |
-
-
-## HRES-614
-
-**Votes:** 2 | **Consistency:** Consistent
-
-[View on Congress.gov](https://www.congress.gov/bill/118/house-resolution/614)
-
-| Date | Roll | Question | Result | Murphy |
-|------|------|----------|--------|--------|
-| Jul 26, 2023 | 367 | Vote | Passed | Yea |
-| Jul 26, 2023 | 368 | Vote | Passed | Aye |
 
 
 ---
