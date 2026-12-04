@@ -1,9 +1,10 @@
 # Recent Votes (Last 30 Days)
 
-*24 votes in the last 30 days*
+*25 votes in the last 30 days*
 
 | Date | Roll | Legislation | Result | Murphy | With Party |
 |------|------|-------------|--------|--------|------------|
+| Dec 03, 2026 | 339 | HR 3495 | Passed | Yea | Yes |
 | Dec 02, 2026 | 338 | HR 4382 | Passed | Yea | Yes |
 | Dec 02, 2026 | 337 | HR 5267 | Passed | Yea | Yes |
 | Dec 02, 2026 | 336 | HRES 1679 | Passed | Aye | Yes |

@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-03T13:34:51.060654",
+  "generated_at": "2026-12-04T20:02:47.208276",
   "participation": {
-    "total_votes": 1941,
-    "participated": 1679,
+    "total_votes": 1942,
+    "participated": 1680,
     "not_voting": 254,
     "not_found": 0,
     "participation_rate": 86.5
   },
   "party_alignment": {
-    "with_party": 1585,
+    "with_party": 1586,
     "against_party": 74,
     "alignment_rate": 95.5,
     "bipartisan_votes": 74,
-    "calculable_votes": 1659
+    "calculable_votes": 1660
   },
   "votes_by_type": {
     "HR": {
-      "count": 739,
+      "count": 740,
       "recent": [
         {
           "roll": 240,
@@ -334,7 +334,7 @@
     }
   },
   "summary": {
-    "total_votes": 1941,
+    "total_votes": 1942,
     "participation_rate": 86.5,
     "party_alignment_rate": 95.5,
     "bipartisan_votes": 74,

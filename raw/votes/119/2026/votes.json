@@ -12314,31 +12314,31 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 337,
-    "date": "2026-12-02T16:08:00-05:00",
+    "roll_number": 339,
+    "date": "2026-12-03T10:11:00-05:00",
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
     "legislation_type": "HR",
-    "legislation_number": "5267",
-    "legislation_url": "https://www.congress.gov/bill/119/house-bill/5267",
-    "source_xml": "https://clerk.house.gov/evs/2026/roll337.xml",
+    "legislation_number": "3495",
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/3495",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll339.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
     "party_totals": [
       {
         "party": "Republican",
-        "yea": 210,
+        "yea": 209,
         "nay": 0,
         "present": 0,
-        "not_voting": 8
+        "not_voting": 9
       },
       {
         "party": "Democratic",
-        "yea": 20,
-        "nay": 187,
+        "yea": 27,
+        "nay": 180,
         "present": 0,
-        "not_voting": 7
+        "not_voting": 6
       },
       {
         "party": "Independent",
@@ -12755,6 +12755,44 @@
         "party": "Democratic",
         "yea": 0,
         "nay": 207,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 337,
+    "date": "2026-12-02T16:08:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "5267",
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/5267",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll337.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 210,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Democratic",
+        "yea": 20,
+        "nay": 187,
         "present": 0,
         "not_voting": 7
       },
