@@ -19,10 +19,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Participation Rate** | 86.2% |
-| **Party Alignment** | 95.8% |
-| **Bipartisan Votes** | 68 |
-| **Total Votes Cast** | 1637 of 1899 |
+| **Participation Rate** | 86.5% |
+| **Party Alignment** | 95.5% |
+| **Bipartisan Votes** | 74 |
+| **Total Votes Cast** | 1680 of 1942 |
 | **Bills Sponsored** | 117 |
 | **Bills Cosponsored** | 817 |
 

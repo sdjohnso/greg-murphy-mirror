@@ -13530,6 +13530,1640 @@
   {
     "congress": 118,
     "session": 2,
+    "roll_number": 365,
+    "date": "2024-07-23T17:00:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1105",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll365.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 147,
+        "nay": 65,
+        "present": 0,
+        "not_voting": 10
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 202,
+        "present": 0,
+        "not_voting": 13
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 368,
+    "date": "2024-07-23T17:09:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1108",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll368.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 121,
+        "nay": 94,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 369,
+    "date": "2024-07-23T17:12:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1109",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll369.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 134,
+        "nay": 79,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 37,
+    "date": "2024-02-06T18:40:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "863",
+    "legislation_url": "https://www.congress.gov/bill/118/house-resolution/863",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll037.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 214,
+        "nay": 4,
+        "present": 0,
+        "not_voting": 1
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 212,
+        "present": 0,
+        "not_voting": 0
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 370,
+    "date": "2024-07-23T17:15:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1110",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll370.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 128,
+        "nay": 88,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 203,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 371,
+    "date": "2024-07-23T17:18:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1111",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll371.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 133,
+        "nay": 82,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 372,
+    "date": "2024-07-23T17:21:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1112",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll372.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 125,
+        "nay": 91,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 374,
+    "date": "2024-07-23T17:28:00-04:00",
+    "question": null,
+    "result": "Agreed to",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1114",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll374.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 210,
+        "nay": 8,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 8,
+        "nay": 196,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 375,
+    "date": "2024-07-23T17:32:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1115",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll375.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 209,
+        "nay": 9,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 376,
+    "date": "2024-07-23T17:35:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1117",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll376.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 144,
+        "nay": 73,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 377,
+    "date": "2024-07-23T17:38:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1120",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll377.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 145,
+        "nay": 69,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 378,
+    "date": "2024-07-23T17:42:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1121",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll378.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 156,
+        "nay": 56,
+        "present": 1,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 201,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 38,
+    "date": "2024-02-06T18:50:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "7217",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/7217",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll038.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 204,
+        "nay": 14,
+        "present": 0,
+        "not_voting": 1
+      },
+      {
+        "party": "Democratic",
+        "yea": 46,
+        "nay": 166,
+        "present": 0,
+        "not_voting": 0
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 380,
+    "date": "2024-07-23T17:52:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "7887",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/7887",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll380.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 178,
+        "nay": 35,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 199,
+        "present": 0,
+        "not_voting": 13
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 382,
+    "date": "2024-07-23T21:30:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1129",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll382.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 134,
+        "nay": 73,
+        "present": 1,
+        "not_voting": 14
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 199,
+        "present": 0,
+        "not_voting": 16
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 383,
+    "date": "2024-07-23T21:33:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1130",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll383.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 144,
+        "nay": 67,
+        "present": 1,
+        "not_voting": 10
+      },
+      {
+        "party": "Democratic",
+        "yea": 1,
+        "nay": 200,
+        "present": 0,
+        "not_voting": 14
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 384,
+    "date": "2024-07-23T21:38:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1138",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll384.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 208,
+        "nay": 8,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 203,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 385,
+    "date": "2024-07-23T21:42:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1140",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll385.xml",
+    "murphy_vote": "No",
+    "voted_with_party": false,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 145,
+        "nay": 65,
+        "present": 1,
+        "not_voting": 11
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 203,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 386,
+    "date": "2024-07-23T21:46:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1143",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll386.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 145,
+        "nay": 68,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 201,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 387,
+    "date": "2024-07-24T10:58:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1144",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll387.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 155,
+        "nay": 46,
+        "present": 0,
+        "not_voting": 22
+      },
+      {
+        "party": "Democratic",
+        "yea": 1,
+        "nay": 190,
+        "present": 0,
+        "not_voting": 24
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 360,
+    "date": "2024-07-23T10:50:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": "HRES",
+    "legislation_number": "1370",
+    "legislation_url": "https://www.congress.gov/bill/118/house-resolution/1370",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll360.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 211,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 197,
+        "present": 0,
+        "not_voting": 15
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 362,
+    "date": "2024-07-23T11:02:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "S",
+    "legislation_number": "227",
+    "legislation_url": "https://www.congress.gov/bill/118/senate-bill/227",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll362.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 206,
+        "nay": 3,
+        "present": 0,
+        "not_voting": 10
+      },
+      {
+        "party": "Democratic",
+        "yea": 198,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 14
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 363,
+    "date": "2024-07-23T16:54:00-04:00",
+    "question": null,
+    "result": "Agreed to",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1099",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll363.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 199,
+        "nay": 2,
+        "present": 0,
+        "not_voting": 22
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 195,
+        "present": 0,
+        "not_voting": 20
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 366,
+    "date": "2024-07-23T17:03:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1106",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll366.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 145,
+        "nay": 71,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 203,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 367,
+    "date": "2024-07-23T17:06:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1107",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll367.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 115,
+        "nay": 101,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 373,
+    "date": "2024-07-23T17:24:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1113",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll373.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 136,
+        "nay": 81,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 394,
+    "date": "2024-07-24T21:25:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1166",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll394.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 205,
+        "nay": 10,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 201,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 396,
+    "date": "2024-07-24T21:32:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1168",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll396.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 172,
+        "nay": 41,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 1,
+        "nay": 202,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 397,
+    "date": "2024-07-24T21:35:00-04:00",
+    "question": null,
+    "result": "Agreed to",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1170",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll397.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 210,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 203,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 399,
+    "date": "2024-07-24T21:49:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "8998",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/8998",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll399.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 209,
+        "nay": 5,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 1,
+        "nay": 200,
+        "present": 0,
+        "not_voting": 11
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 400,
+    "date": "2024-07-25T10:59:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1371",
+    "legislation_url": "https://www.congress.gov/bill/118/house-resolution/1371",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll400.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 214,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 6,
+        "nay": 196,
+        "present": 0,
+        "not_voting": 10
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 401,
+    "date": "2024-09-09T18:53:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1157",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1157",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll401.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 172,
+        "nay": 25,
+        "present": 0,
+        "not_voting": 22
+      },
+      {
+        "party": "Democratic",
+        "yea": 179,
+        "nay": 11,
+        "present": 0,
+        "not_voting": 21
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 402,
+    "date": "2024-09-09T19:07:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "8333",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/8333",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll402.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 195,
+        "nay": 2,
+        "present": 0,
+        "not_voting": 23
+      },
+      {
+        "party": "Democratic",
+        "yea": 111,
+        "nay": 79,
+        "present": 0,
+        "not_voting": 21
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 403,
+    "date": "2024-09-10T13:52:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1430",
+    "legislation_url": "https://www.congress.gov/bill/118/house-resolution/1430",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll403.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 193,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 27
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 189,
+        "present": 0,
+        "not_voting": 22
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 404,
+    "date": "2024-09-10T13:59:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": "HRES",
+    "legislation_number": "1430",
+    "legislation_url": "https://www.congress.gov/bill/118/house-resolution/1430",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll404.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 209,
+        "nay": 2,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 204,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 405,
+    "date": "2024-09-10T14:07:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1103",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1103",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll405.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 212,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 201,
+        "nay": 2,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 406,
+    "date": "2024-09-10T16:26:00-04:00",
+    "question": null,
+    "result": "Agreed to",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1181",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll406.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 207,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 16
+      },
+      {
+        "party": "Democratic",
+        "yea": 46,
+        "nay": 151,
+        "present": 0,
+        "not_voting": 17
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 407,
+    "date": "2024-09-10T16:36:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1516",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1516",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll407.xml",
+    "murphy_vote": "Nay",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 0,
+        "nay": 213,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 197,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 14
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 408,
+    "date": "2024-09-10T16:44:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1516",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1516",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll408.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 213,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 36,
+        "nay": 161,
+        "present": 0,
+        "not_voting": 14
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 409,
+    "date": "2024-09-11T16:47:00-04:00",
+    "question": null,
+    "result": "Agreed to",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": "https://www.congress.gov/amendment/118/house-amendment/1190",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll409.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 211,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 12
+      },
+      {
+        "party": "Democratic",
+        "yea": 192,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 22
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 41,
+    "date": "2024-02-13T19:02:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "5856",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/5856",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll041.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 205,
+        "nay": 11,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Democratic",
+        "yea": 209,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 410,
+    "date": "2024-09-11T16:58:00-04:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1425",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1425",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll410.xml",
+    "murphy_vote": "Nay",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 0,
+        "nay": 215,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 202,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
+    "roll_number": 411,
+    "date": "2024-09-11T17:06:00-04:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "1425",
+    "legislation_url": "https://www.congress.gov/bill/118/house-bill/1425",
+    "source_xml": "https://clerk.house.gov/evs/2024/roll411.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 215,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Democratic",
+        "yea": 4,
+        "nay": 199,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 118,
+    "session": 2,
     "roll_number": 412,
     "date": "2024-09-11T17:13:00-04:00",
     "question": null,
