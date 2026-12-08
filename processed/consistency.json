@@ -1,5 +1,5 @@
 {
-  "inconsistent_bill_count": 125,
+  "inconsistent_bill_count": 123,
   "inconsistent_bills": {
     "HR-4366": {
       "vote_count": 2,
@@ -2898,7 +2898,7 @@
       "legislation_url": "https://www.congress.gov/bill/118/house-resolution/757"
     },
     "HRES-863": {
-      "vote_count": 4,
+      "vote_count": 3,
       "consistent": false,
       "votes": [
         {
@@ -2908,16 +2908,6 @@
           "question": null,
           "result": "Passed",
           "murphy_vote": "Nay",
-          "voted_with_party": true,
-          "legislation_url": "https://www.congress.gov/bill/118/house-resolution/863"
-        },
-        {
-          "roll_number": 37,
-          "congress": 118,
-          "date": "2024-02-06T18:40:00-05:00",
-          "question": null,
-          "result": "Failed",
-          "murphy_vote": "Yea",
           "voted_with_party": true,
           "legislation_url": "https://www.congress.gov/bill/118/house-resolution/863"
         },
@@ -3287,60 +3277,6 @@
         }
       ],
       "legislation_url": "https://www.congress.gov/bill/118/house-bill/7700"
-    },
-    "HR-1516": {
-      "vote_count": 2,
-      "consistent": false,
-      "votes": [
-        {
-          "roll_number": 407,
-          "congress": 118,
-          "date": "2024-09-10T16:36:00-04:00",
-          "question": null,
-          "result": "Failed",
-          "murphy_vote": "Nay",
-          "voted_with_party": true,
-          "legislation_url": "https://www.congress.gov/bill/118/house-bill/1516"
-        },
-        {
-          "roll_number": 408,
-          "congress": 118,
-          "date": "2024-09-10T16:44:00-04:00",
-          "question": null,
-          "result": "Passed",
-          "murphy_vote": "Yea",
-          "voted_with_party": true,
-          "legislation_url": "https://www.congress.gov/bill/118/house-bill/1516"
-        }
-      ],
-      "legislation_url": "https://www.congress.gov/bill/118/house-bill/1516"
-    },
-    "HR-1425": {
-      "vote_count": 2,
-      "consistent": false,
-      "votes": [
-        {
-          "roll_number": 410,
-          "congress": 118,
-          "date": "2024-09-11T16:58:00-04:00",
-          "question": null,
-          "result": "Failed",
-          "murphy_vote": "Nay",
-          "voted_with_party": true,
-          "legislation_url": "https://www.congress.gov/bill/118/house-bill/1425"
-        },
-        {
-          "roll_number": 411,
-          "congress": 118,
-          "date": "2024-09-11T17:06:00-04:00",
-          "question": null,
-          "result": "Passed",
-          "murphy_vote": "Yea",
-          "voted_with_party": true,
-          "legislation_url": "https://www.congress.gov/bill/118/house-bill/1425"
-        }
-      ],
-      "legislation_url": "https://www.congress.gov/bill/118/house-bill/1425"
     },
     "HR-5339": {
       "vote_count": 2,
@@ -3930,7 +3866,7 @@
       }
     }
   ],
-  "against_party_count": 74,
+  "against_party_count": 68,
   "against_party_votes": [
     {
       "roll_number": 539,

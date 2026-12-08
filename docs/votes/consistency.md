@@ -4,8 +4,8 @@
 
 | Metric | Count |
 |--------|-------|
-| Bills with Inconsistent Positions | 125 |
-| Votes Against Party | 74 |
+| Bills with Inconsistent Positions | 123 |
+| Votes Against Party | 68 |
 | Cosponsored Bills Voted Against | 20 |
 
 ## Recent Votes Against Party

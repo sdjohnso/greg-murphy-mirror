@@ -4,36 +4,36 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Votes** | 1942 |
-| **Participated** | 1680 |
+| **Total Votes** | 1899 |
+| **Participated** | 1637 |
 | **Not Voting** | 254 |
-| **Participation Rate** | 86.5% |
+| **Participation Rate** | 86.2% |
 
 ## Party Alignment
 
 | Metric | Value |
 |--------|-------|
-| **Voted with Party** | 1586 |
-| **Voted Against Party** | 74 |
-| **Alignment Rate** | 95.5% |
-| **Bipartisan Votes** | 74 |
+| **Voted with Party** | 1549 |
+| **Voted Against Party** | 68 |
+| **Alignment Rate** | 95.8% |
+| **Bipartisan Votes** | 68 |
 
 ## Votes by Congress
 
 | Congress | Votes |
 |----------|-------|
 | 119th | 701 |
-| 118th | 1241 |
+| 118th | 1198 |
 
 
 ## Votes by Legislation Type
 
 | Type | Count |
 |------|-------|
-| HR | 740 |
-| null | 679 |
-| HRES | 375 |
-| S | 59 |
+| HR | 729 |
+| null | 653 |
+| HRES | 370 |
+| S | 58 |
 | HJRES | 51 |
 | HCONRES | 26 |
 | SJRES | 11 |

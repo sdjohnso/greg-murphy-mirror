@@ -120,20 +120,6 @@ This page shows bills that received multiple votes (amendments, recommit motions
 | Jan 21, 2026 | 35 | Vote | Passed | Aye |
 
 
-## HRES-863
-
-**Votes:** 4 | **Consistency:** **Inconsistent**
-
-[View on Congress.gov](https://www.congress.gov/bill/118/house-resolution/863)
-
-| Date | Roll | Question | Result | Murphy |
-|------|------|----------|--------|--------|
-| Nov 13, 2023 | 645 | Vote | Passed | Nay |
-| Feb 06, 2024 | 37 | Vote | Failed | Yea |
-| Feb 13, 2024 | 42 | Vote | Passed | Yea |
-| Feb 13, 2024 | 43 | Vote | Passed | Yea |
-
-
 ## HRES-1486
 
 **Votes:** 3 | **Consistency:** Consistent
@@ -366,6 +352,19 @@ This page shows bills that received multiple votes (amendments, recommit motions
 | May 23, 2024 | 231 | Vote | Failed | Not Voting |
 | May 23, 2024 | 232 | Vote | Passed | Not Voting |
 | Jan 13, 2025 | 8 | Vote | Passed | Yea |
+
+
+## HRES-863
+
+**Votes:** 3 | **Consistency:** **Inconsistent**
+
+[View on Congress.gov](https://www.congress.gov/bill/118/house-resolution/863)
+
+| Date | Roll | Question | Result | Murphy |
+|------|------|----------|--------|--------|
+| Nov 13, 2023 | 645 | Vote | Passed | Nay |
+| Feb 13, 2024 | 42 | Vote | Passed | Yea |
+| Feb 13, 2024 | 43 | Vote | Passed | Yea |
 
 
 ## HR-2925
