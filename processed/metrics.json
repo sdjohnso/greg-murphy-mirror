@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T22:43:21.638393",
+  "generated_at": "2026-12-10T01:49:42.061711",
   "participation": {
-    "total_votes": 1942,
-    "participated": 1680,
-    "not_voting": 254,
+    "total_votes": 1949,
+    "participated": 1686,
+    "not_voting": 255,
     "not_found": 0,
     "participation_rate": 86.5
   },
   "party_alignment": {
-    "with_party": 1586,
+    "with_party": 1592,
     "against_party": 74,
-    "alignment_rate": 95.5,
+    "alignment_rate": 95.6,
     "bipartisan_votes": 74,
-    "calculable_votes": 1660
+    "calculable_votes": 1666
   },
   "votes_by_type": {
     "HR": {
@@ -56,7 +56,7 @@
       ]
     },
     "null": {
-      "count": 679,
+      "count": 684,
       "recent": [
         {
           "roll": 320,
@@ -136,7 +136,7 @@
       ]
     },
     "S": {
-      "count": 59,
+      "count": 61,
       "recent": [
         {
           "roll": 72,
@@ -334,9 +334,9 @@
     }
   },
   "summary": {
-    "total_votes": 1942,
+    "total_votes": 1949,
     "participation_rate": 86.5,
-    "party_alignment_rate": 95.5,
+    "party_alignment_rate": 95.6,
     "bipartisan_votes": 74,
     "bills_sponsored": 117,
     "bills_cosponsored": 817

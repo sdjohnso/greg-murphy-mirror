@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:16:48.850692",
+  "generated_at": "2026-12-10T01:22:49.613081",
   "week_of": "2026-12-07",
   "days": [
     {
@@ -118,6 +118,13 @@
       "date": "2026-12-09",
       "bills": [
         {
+          "bill_id": "H.R. 8463",
+          "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+          "procedure": "suspension",
+          "sponsor": "Rep. Comer / Oversight and Government Reform Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8463"
+        },
+        {
           "bill_id": "H.R. 11236",
           "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
           "procedure": "suspension",
@@ -125,11 +132,11 @@
           "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11236"
         },
         {
-          "bill_id": "H.R. 8463",
-          "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+          "bill_id": "H.R. 11235",
+          "title": "",
           "procedure": "suspension",
-          "sponsor": "Rep. Comer / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8463"
+          "sponsor": "",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235"
         },
         {
           "bill_id": "H.R. 8730",
