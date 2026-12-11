@@ -1,6 +1,6 @@
 # Rep. Greg Murphy Congressional Dashboard
 
-*Data updated: 2026-12-10*
+*Data updated: 2026-12-11*
 
 ## Representative Profile
 
@@ -19,10 +19,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Participation Rate** | 86.5% |
+| **Participation Rate** | 86.6% |
 | **Party Alignment** | 95.6% |
 | **Bipartisan Votes** | 74 |
-| **Total Votes Cast** | 1686 of 1949 |
+| **Total Votes Cast** | 1694 of 1957 |
 | **Bills Sponsored** | 117 |
 | **Bills Cosponsored** | 817 |
 

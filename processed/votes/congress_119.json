@@ -25820,52 +25820,14 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 344,
-    "date": "2026-12-09T17:35:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll344.xml",
-    "murphy_vote": "Yea",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 213,
-        "nay": 0,
-        "present": 1,
-        "not_voting": 4
-      },
-      {
-        "party": "Democratic",
-        "yea": 18,
-        "nay": 149,
-        "present": 43,
-        "not_voting": 3
-      },
-      {
-        "party": "Independent",
-        "yea": 1,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
     "roll_number": 342,
     "date": "2026-12-09T13:28:00-05:00",
     "question": null,
     "result": "Passed",
     "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "S",
+    "legislation_number": "675",
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/675",
     "source_xml": "https://clerk.house.gov/evs/2026/roll342.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -25934,14 +25896,52 @@
   {
     "congress": 119,
     "session": 2,
+    "roll_number": 344,
+    "date": "2026-12-09T17:35:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1690",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1690",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll344.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 213,
+        "nay": 0,
+        "present": 1,
+        "not_voting": 4
+      },
+      {
+        "party": "Democratic",
+        "yea": 18,
+        "nay": 149,
+        "present": 43,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
     "roll_number": 345,
     "date": "2026-12-09T17:42:00-05:00",
     "question": null,
     "result": "Failed",
     "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HR",
+    "legislation_number": "11236",
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/11236",
     "source_xml": "https://clerk.house.gov/evs/2026/roll345.xml",
     "murphy_vote": "Not Voting",
     "voted_with_party": null,
@@ -25977,9 +25977,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1689",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1689",
     "source_xml": "https://clerk.house.gov/evs/2026/roll343.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -26015,9 +26015,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HR",
+    "legislation_number": "11235",
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/11235",
     "source_xml": "https://clerk.house.gov/evs/2026/roll346.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -26035,6 +26035,310 @@
         "nay": 125,
         "present": 0,
         "not_voting": 5
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 352,
+    "date": "2026-12-10T15:40:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll352.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 201,
+        "nay": 8,
+        "present": 0,
+        "not_voting": 9
+      },
+      {
+        "party": "Democratic",
+        "yea": 207,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 353,
+    "date": "2026-12-10T15:55:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll353.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 195,
+        "nay": 17,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 208,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 354,
+    "date": "2026-12-10T17:38:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll354.xml",
+    "murphy_vote": "Nay",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 4,
+        "nay": 207,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 209,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 4
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 347,
+    "date": "2026-12-10T11:35:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll347.xml",
+    "murphy_vote": "Nay",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 12,
+        "nay": 149,
+        "present": 0,
+        "not_voting": 57
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 193,
+        "present": 0,
+        "not_voting": 20
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 348,
+    "date": "2026-12-10T13:22:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll348.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 209,
+        "nay": 3,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 208,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 349,
+    "date": "2026-12-10T15:00:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll349.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 202,
+        "nay": 12,
+        "present": 0,
+        "not_voting": 4
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 208,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 350,
+    "date": "2026-12-10T15:24:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll350.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 211,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 209,
+        "present": 0,
+        "not_voting": 4
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 351,
+    "date": "2026-12-10T15:32:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll351.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 196,
+        "nay": 14,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 210,
+        "present": 0,
+        "not_voting": 3
       },
       {
         "party": "Independent",
