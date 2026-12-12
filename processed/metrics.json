@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T04:44:59.314475",
+  "generated_at": "2026-12-12T04:32:41.476375",
   "participation": {
-    "total_votes": 1957,
-    "participated": 1694,
+    "total_votes": 1958,
+    "participated": 1695,
     "not_voting": 255,
     "not_found": 0,
     "participation_rate": 86.6
   },
   "party_alignment": {
-    "with_party": 1600,
+    "with_party": 1601,
     "against_party": 74,
     "alignment_rate": 95.6,
     "bipartisan_votes": 74,
-    "calculable_votes": 1674
+    "calculable_votes": 1675
   },
   "votes_by_type": {
     "HR": {
@@ -56,7 +56,7 @@
       ]
     },
     "null": {
-      "count": 687,
+      "count": 681,
       "recent": [
         {
           "roll": 320,
@@ -96,7 +96,7 @@
       ]
     },
     "HRES": {
-      "count": 377,
+      "count": 383,
       "recent": [
         {
           "roll": 296,
@@ -216,7 +216,7 @@
       ]
     },
     "HCONRES": {
-      "count": 26,
+      "count": 27,
       "recent": [
         {
           "roll": 100,
@@ -334,7 +334,7 @@
     }
   },
   "summary": {
-    "total_votes": 1957,
+    "total_votes": 1958,
     "participation_rate": 86.6,
     "party_alignment_rate": 95.6,
     "bipartisan_votes": 74,

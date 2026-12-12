@@ -43060,120 +43060,6 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 352,
-    "date": "2026-12-10T15:40:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll352.xml",
-    "murphy_vote": "Yea",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 201,
-        "nay": 8,
-        "present": 0,
-        "not_voting": 9
-      },
-      {
-        "party": "Democratic",
-        "yea": 207,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 6
-      },
-      {
-        "party": "Independent",
-        "yea": 1,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
-    "roll_number": 353,
-    "date": "2026-12-10T15:55:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "Recorded Vote",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll353.xml",
-    "murphy_vote": "Aye",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 195,
-        "nay": 17,
-        "present": 0,
-        "not_voting": 6
-      },
-      {
-        "party": "Democratic",
-        "yea": 208,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 5
-      },
-      {
-        "party": "Independent",
-        "yea": 1,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
-    "roll_number": 354,
-    "date": "2026-12-10T17:38:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll354.xml",
-    "murphy_vote": "Nay",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 4,
-        "nay": 207,
-        "present": 0,
-        "not_voting": 7
-      },
-      {
-        "party": "Democratic",
-        "yea": 209,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 4
-      },
-      {
-        "party": "Independent",
-        "yea": 0,
-        "nay": 1,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
     "roll_number": 347,
     "date": "2026-12-10T11:35:00-05:00",
     "question": null,
@@ -43212,31 +43098,31 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 348,
-    "date": "2026-12-10T13:22:00-05:00",
+    "roll_number": 352,
+    "date": "2026-12-10T15:40:00-05:00",
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll348.xml",
+    "legislation_type": "HRES",
+    "legislation_number": "1693",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1693",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll352.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
     "party_totals": [
       {
         "party": "Republican",
-        "yea": 209,
-        "nay": 3,
+        "yea": 201,
+        "nay": 8,
         "present": 0,
-        "not_voting": 6
+        "not_voting": 9
       },
       {
         "party": "Democratic",
-        "yea": 2,
-        "nay": 208,
+        "yea": 207,
+        "nay": 0,
         "present": 0,
-        "not_voting": 3
+        "not_voting": 6
       },
       {
         "party": "Independent",
@@ -43250,14 +43136,128 @@
   {
     "congress": 119,
     "session": 2,
+    "roll_number": 355,
+    "date": "2026-12-11T10:53:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll355.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 168,
+        "nay": 43,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 207,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 353,
+    "date": "2026-12-10T15:55:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Recorded Vote",
+    "legislation_type": "HRES",
+    "legislation_number": "1693",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1693",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll353.xml",
+    "murphy_vote": "Aye",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 195,
+        "nay": 17,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 208,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 5
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 354,
+    "date": "2026-12-10T17:38:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HCONRES",
+    "legislation_number": "126",
+    "legislation_url": "https://www.congress.gov/bill/119/house-concurrent-resolution/126",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll354.xml",
+    "murphy_vote": "Nay",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 4,
+        "nay": 207,
+        "present": 0,
+        "not_voting": 7
+      },
+      {
+        "party": "Democratic",
+        "yea": 209,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 4
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 1,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
     "roll_number": 349,
     "date": "2026-12-10T15:00:00-05:00",
     "question": null,
     "result": "Failed",
     "vote_type": "Recorded Vote",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1692",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1692",
     "source_xml": "https://clerk.house.gov/evs/2026/roll349.xml",
     "murphy_vote": "Aye",
     "voted_with_party": true,
@@ -43293,9 +43293,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1691",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1691",
     "source_xml": "https://clerk.house.gov/evs/2026/roll350.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -43331,9 +43331,9 @@
     "question": null,
     "result": "Failed",
     "vote_type": "Recorded Vote",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1691",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1691",
     "source_xml": "https://clerk.house.gov/evs/2026/roll351.xml",
     "murphy_vote": "Aye",
     "voted_with_party": true,
@@ -43349,6 +43349,44 @@
         "party": "Democratic",
         "yea": 0,
         "nay": 210,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 348,
+    "date": "2026-12-10T13:22:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1692",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1692",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll348.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 209,
+        "nay": 3,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 2,
+        "nay": 208,
         "present": 0,
         "not_voting": 3
       },
