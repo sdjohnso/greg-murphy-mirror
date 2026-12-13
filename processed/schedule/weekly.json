@@ -1,275 +1,163 @@
 {
-  "generated_at": "2026-12-12T04:02:44.423372",
+  "generated_at": "2026-12-13T02:39:55.848871",
   "week_of": "2026-12-07",
   "days": [
     {
-      "day": "Tuesday",
-      "date": "2026-12-08",
+      "day": "Monday",
+      "date": "2026-12-14",
       "bills": [
         {
-          "bill_id": "H.R. 8225",
-          "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+          "bill_id": "H.R. 255",
+          "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
           "procedure": "suspension",
-          "sponsor": "Rep. Moore (UT",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8225"
+          "sponsor": "Rep. Arrington / Veterans' Affairs Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
         },
         {
-          "bill_id": "H.R. 6099",
-          "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post OfficeBuilding\".",
+          "bill_id": "H.R. 11333",
+          "title": "Registration Review of Glyphosate Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Mannion / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6099"
+          "sponsor": "Rep. Cammack / Agriculture Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11333"
         },
         {
-          "bill_id": "H.R. 2488",
-          "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+          "bill_id": "H.R. 2805",
+          "title": "PLAN for Broadband Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Bera / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2488"
+          "sponsor": "Rep. Walberg / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2805"
         },
         {
-          "bill_id": "H.R. 9026",
-          "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+          "bill_id": "H.R. 6207",
+          "title": "Chip EQUIP Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Gillen / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9026"
+          "sponsor": "Rep. Lofgren / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6207"
         },
         {
-          "bill_id": "H.R. 8359",
-          "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+          "bill_id": "H.R. 11321",
+          "title": "Health Care Extenders and Improvement Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Wagner / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8359"
+          "sponsor": "Rep. Guthrie / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11321"
         },
         {
-          "bill_id": "H.R. 8945",
-          "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+          "bill_id": "H.R. 11115",
+          "title": "Fuel Freedom Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Tokuda / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8945"
+          "sponsor": "Rep. Roy / Energy and Commerce Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11115"
         },
         {
-          "bill_id": "H.R. 4283",
-          "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\"",
+          "bill_id": "H.R. 5584",
+          "title": "LIFT AI Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Issa / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4283"
+          "sponsor": "Rep. Kean / Science, Space, and Technology Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584"
         },
         {
-          "bill_id": "H.R. 8419",
-          "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+          "bill_id": "H.R. 2385",
+          "title": "CREATE AI Act of 2025",
           "procedure": "suspension",
-          "sponsor": "Rep. Moskowitz / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8419"
+          "sponsor": "Rep. Obernolte / Science, Space, and Technology Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385"
         },
         {
-          "bill_id": "H.R. 8326",
-          "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+          "bill_id": "H.R. 11373",
+          "title": "SECURE 2.0 Technical Corrections Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Conaway / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8326"
-        },
-        {
-          "bill_id": "H.R. 8999",
-          "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
-          "procedure": "suspension",
-          "sponsor": "Rep. Scholten / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8999"
-        },
-        {
-          "bill_id": "H.R. 10443",
-          "title": "American Procurement Improvement Act of 2026",
-          "procedure": "suspension",
-          "sponsor": "Rep. Hoyer / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10443"
-        },
-        {
-          "bill_id": "H.R. 1964",
-          "title": "Las Cruces Bataan Memorial Clinic Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Vasquez / Veterans' Affairs Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1964"
-        },
-        {
-          "bill_id": "H.R. 6869",
-          "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Leger Fernandez / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6869"
-        },
-        {
-          "bill_id": "H.R. 6685",
-          "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Finstad / Ways and Means Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6685"
-        },
-        {
-          "bill_id": "H.R. 9489",
-          "title": "GRACE for Military Survivors Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Thompson (CA",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9489"
+          "sponsor": "Rep. Smith (MO",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11373"
         }
       ]
     },
     {
-      "day": "Wednesday",
-      "date": "2026-12-09",
+      "day": "Tuesday",
+      "date": "2026-12-15",
       "bills": [
         {
-          "bill_id": "H.R. 8463",
-          "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+          "bill_id": "H.Res. 1696",
+          "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
           "procedure": "suspension",
-          "sponsor": "Rep. Comer / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8463"
+          "sponsor": "Rep. Cammack / Rules Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
         },
         {
-          "bill_id": "H.R. 11236",
-          "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+          "bill_id": "H.R. 11158",
+          "title": "Unaccompanied Children Protection and Accountability Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Luna / Oversight and Government Reform Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11236"
+          "sponsor": "Rep. Higgins / Judiciary Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11158"
         },
         {
-          "bill_id": "H.R. 11235",
+          "bill_id": "H.J.Res. 152",
+          "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+          "procedure": "suspension",
+          "sponsor": "Rep. Lee / Judiciary Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152"
+        },
+        {
+          "bill_id": "H.R. 3307",
+          "title": "Eastern Mediterranean Gateway Act",
+          "procedure": "suspension",
+          "sponsor": "Rep. Schneider / Foreign Affairs Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3307"
+        },
+        {
+          "bill_id": "H.R. 1144",
+          "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+          "procedure": "suspension",
+          "sponsor": "Rep. Smith (NJ",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
+        },
+        {
+          "bill_id": "H.R. 4931",
+          "title": "National Park System Long-Term Lease Investment Act",
+          "procedure": "suspension",
+          "sponsor": "Rep. Murphy / Natural Resources Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4931"
+        },
+        {
+          "bill_id": "H.R. 2137",
           "title": "",
           "procedure": "suspension",
           "sponsor": "",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11235"
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2137"
         },
         {
-          "bill_id": "H.R. 8730",
-          "title": "Connected Vehicle Security Act of 2026",
+          "bill_id": "H.R. 2306",
+          "title": "Adams Memorial-Great American Heroes Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Moolenaar / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730"
+          "sponsor": "Rep. Moolenaar / Natural Resources Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2306"
         },
         {
-          "bill_id": "H.R. 2001",
-          "title": "Action for Dental Health Act",
+          "bill_id": "H.R. 2290",
+          "title": "World War II Women's Memorial Location Act",
           "procedure": "suspension",
-          "sponsor": "Rep. Kelly (IL",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2001"
+          "sponsor": "Rep. Dingell / Natural Resources Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2290"
         },
         {
-          "bill_id": "H.R. 1493",
-          "title": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
+          "bill_id": "H.R. 3334",
+          "title": "USCP Empowerment Act of 2025",
           "procedure": "suspension",
-          "sponsor": "Rep. Pallone / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1493"
+          "sponsor": "Rep. Crane / House Administration Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3334"
         },
         {
-          "bill_id": "H.R. 3286",
-          "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025",
-          "procedure": "suspension",
-          "sponsor": "Rep. Guthrie / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3286"
+          "bill_id": "H.R. 11244",
+          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+          "procedure": "rule",
+          "sponsor": "Rep. Rogers (AL",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11244"
         },
         {
-          "bill_id": "H.R. 8674",
-          "title": "Geese House Site Conveyance Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Begich / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8674"
-        },
-        {
-          "bill_id": "H.R. 7031",
-          "title": "Making National Parks Safer Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Fulcher / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7031"
-        },
-        {
-          "bill_id": "H.R. 9416",
-          "title": "Ocmulgee Mounds National Park Redesignation Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Scott (GA",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9416"
-        },
-        {
-          "bill_id": "H.R. 7882",
-          "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico",
-          "procedure": "suspension",
-          "sponsor": "Rep. Stauber / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7882"
-        },
-        {
-          "bill_id": "H.R. 8546",
-          "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Issa / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8546"
-        },
-        {
-          "bill_id": "H.R. 9148",
-          "title": "Scipio Jones House Assessment Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Hill / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9148"
-        },
-        {
-          "bill_id": "H.R. 7495",
-          "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes",
-          "procedure": "suspension",
-          "sponsor": "Rep. Fitzgerald / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7495"
-        },
-        {
-          "bill_id": "H.R. 8276",
-          "title": "Quindaro Townsite National Historic Landmark Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Schmidt / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8276"
-        },
-        {
-          "bill_id": "H.R. 8735",
-          "title": "American Sovereignty and Monterey Historic Military Site Study Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Panetta / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8735"
-        },
-        {
-          "bill_id": "H.R. 2785",
-          "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Leger Fernandez / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2785"
-        },
-        {
-          "bill_id": "H.R. 7254",
-          "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Huffman / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7254"
-        },
-        {
-          "bill_id": "H.R. 8597",
-          "title": "Air Traffic Situational Awareness Enhancement Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Begich / Transportation and Infrastructure Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8597"
-        },
-        {
-          "bill_id": "H.R. 5645",
-          "title": "Pray Safe Act of 2025",
-          "procedure": "suspension",
-          "sponsor": "Rep. Meng / Transportation and Infrastructure Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5645"
-        },
-        {
-          "bill_id": "H.R. 8409",
-          "title": "Post-Disaster Protection Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Frost / Transportation and Infrastructure Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8409"
-        },
-        {
-          "bill_id": "H.Res. 1684",
-          "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
-          "procedure": "may_be_considered",
-          "sponsor": "Rep. Green (TX",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1684"
+          "bill_id": "H.R. 11245",
+          "title": "Foreign Intelligence Accountability Act",
+          "procedure": "rule",
+          "sponsor": "Rep. Crawford / Intelligence Committee and Judiciary Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11245"
         }
       ]
     }
