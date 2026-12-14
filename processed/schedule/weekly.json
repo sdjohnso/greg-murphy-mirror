@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T02:39:55.848871",
-  "week_of": "2026-12-07",
+  "generated_at": "2026-12-14T02:23:51.538690",
+  "week_of": "2026-12-14",
   "days": [
     {
       "day": "Monday",
@@ -118,11 +118,11 @@
           "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4931"
         },
         {
-          "bill_id": "H.R. 2137",
+          "bill_id": "H.R. 2317",
           "title": "",
           "procedure": "suspension",
           "sponsor": "",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2137"
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2317"
         },
         {
           "bill_id": "H.R. 2306",
