@@ -43250,6 +43250,82 @@
   {
     "congress": 119,
     "session": 2,
+    "roll_number": 356,
+    "date": "2026-12-14T18:59:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll356.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 170,
+        "nay": 6,
+        "present": 0,
+        "not_voting": 41
+      },
+      {
+        "party": "Democratic",
+        "yea": 187,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 26
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 357,
+    "date": "2026-12-14T19:07:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": null,
+    "legislation_number": null,
+    "legislation_url": null,
+    "source_xml": "https://clerk.house.gov/evs/2026/roll357.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 166,
+        "nay": 9,
+        "present": 0,
+        "not_voting": 42
+      },
+      {
+        "party": "Democratic",
+        "yea": 188,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 25
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
     "roll_number": 349,
     "date": "2026-12-10T15:00:00-05:00",
     "question": null,

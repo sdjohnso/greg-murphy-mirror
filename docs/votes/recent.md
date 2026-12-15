@@ -1,9 +1,11 @@
 # Recent Votes (Last 30 Days)
 
-*32 votes in the last 30 days*
+*34 votes in the last 30 days*
 
 | Date | Roll | Legislation | Result | Murphy | With Party |
 |------|------|-------------|--------|--------|------------|
+| Dec 14, 2026 | 357 | None None | Passed | Yea | Yes |
+| Dec 14, 2026 | 356 | None None | Passed | Yea | Yes |
 | Dec 11, 2026 | 355 | HR 11270 | Passed | Yea | Yes |
 | Dec 10, 2026 | 354 | HCONRES 126 | Passed | Nay | Yes |
 | Dec 10, 2026 | 353 | HRES 1693 | Passed | Aye | Yes |
