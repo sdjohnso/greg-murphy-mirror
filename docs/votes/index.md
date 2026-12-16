@@ -31,9 +31,9 @@
 | Type | Count |
 |------|-------|
 | HR | 744 |
-| null | 687 |
-| HRES | 384 |
-| S | 62 |
+| null | 680 |
+| HRES | 389 |
+| S | 64 |
 | HJRES | 51 |
 | HCONRES | 27 |
 | SJRES | 11 |

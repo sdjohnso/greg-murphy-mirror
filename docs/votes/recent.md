@@ -4,13 +4,13 @@
 
 | Date | Roll | Legislation | Result | Murphy | With Party |
 |------|------|-------------|--------|--------|------------|
-| Dec 15, 2026 | 364 | None None | Passed | Yea | Yes |
-| Dec 15, 2026 | 363 | None None | Failed | Nay | Yes |
-| Dec 15, 2026 | 362 | None None | Failed | Yea | Yes |
-| Dec 15, 2026 | 361 | None None | Passed | Yea | Yes |
-| Dec 15, 2026 | 360 | None None | Passed | Yea | Yes |
-| Dec 15, 2026 | 359 | None None | Failed | Aye | Yes |
-| Dec 15, 2026 | 358 | None None | Passed | Yea | Yes |
+| Dec 15, 2026 | 364 | S 4668 | Passed | Yea | Yes |
+| Dec 15, 2026 | 363 | S 4668 | Failed | Nay | Yes |
+| Dec 15, 2026 | 362 | HRES 1696 | Failed | Yea | Yes |
+| Dec 15, 2026 | 361 | HRES 1698 | Passed | Yea | Yes |
+| Dec 15, 2026 | 360 | HRES 1698 | Passed | Yea | Yes |
+| Dec 15, 2026 | 359 | HRES 1699 | Failed | Aye | Yes |
+| Dec 15, 2026 | 358 | HRES 1699 | Passed | Yea | Yes |
 | Dec 14, 2026 | 357 | HR 11373 | Passed | Yea | Yes |
 | Dec 14, 2026 | 356 | HRES 1697 | Passed | Yea | Yes |
 | Dec 11, 2026 | 355 | HR 11270 | Passed | Yea | Yes |

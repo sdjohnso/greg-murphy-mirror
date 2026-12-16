@@ -43293,9 +43293,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "S",
+    "legislation_number": "4668",
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/4668",
     "source_xml": "https://clerk.house.gov/evs/2026/roll364.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -43516,14 +43516,90 @@
   {
     "congress": 119,
     "session": 2,
+    "roll_number": 358,
+    "date": "2026-12-15T16:15:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "Yea-and-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1699",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1699",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll358.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 212,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 6
+      },
+      {
+        "party": "Democratic",
+        "yea": 0,
+        "nay": 210,
+        "present": 0,
+        "not_voting": 3
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 362,
+    "date": "2026-12-15T17:17:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HRES",
+    "legislation_number": "1696",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1696",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll362.xml",
+    "murphy_vote": "Yea",
+    "voted_with_party": true,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 204,
+        "nay": 5,
+        "present": 0,
+        "not_voting": 8
+      },
+      {
+        "party": "Democratic",
+        "yea": 15,
+        "nay": 197,
+        "present": 0,
+        "not_voting": 1
+      },
+      {
+        "party": "Independent",
+        "yea": 1,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 0
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
     "roll_number": 359,
     "date": "2026-12-15T16:54:00-05:00",
     "question": null,
     "result": "Failed",
     "vote_type": "Recorded Vote",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1699",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1699",
     "source_xml": "https://clerk.house.gov/evs/2026/roll359.xml",
     "murphy_vote": "Aye",
     "voted_with_party": true,
@@ -43559,9 +43635,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1698",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1698",
     "source_xml": "https://clerk.house.gov/evs/2026/roll360.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -43597,9 +43673,9 @@
     "question": null,
     "result": "Passed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "HRES",
+    "legislation_number": "1698",
+    "legislation_url": "https://www.congress.gov/bill/119/house-resolution/1698",
     "source_xml": "https://clerk.house.gov/evs/2026/roll361.xml",
     "murphy_vote": "Yea",
     "voted_with_party": true,
@@ -43630,90 +43706,14 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 362,
-    "date": "2026-12-15T17:17:00-05:00",
-    "question": null,
-    "result": "Failed",
-    "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll362.xml",
-    "murphy_vote": "Yea",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 204,
-        "nay": 5,
-        "present": 0,
-        "not_voting": 8
-      },
-      {
-        "party": "Democratic",
-        "yea": 15,
-        "nay": 197,
-        "present": 0,
-        "not_voting": 1
-      },
-      {
-        "party": "Independent",
-        "yea": 1,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
-    "roll_number": 358,
-    "date": "2026-12-15T16:15:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
-    "source_xml": "https://clerk.house.gov/evs/2026/roll358.xml",
-    "murphy_vote": "Yea",
-    "voted_with_party": true,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 212,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 6
-      },
-      {
-        "party": "Democratic",
-        "yea": 0,
-        "nay": 210,
-        "present": 0,
-        "not_voting": 3
-      },
-      {
-        "party": "Independent",
-        "yea": 1,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
     "roll_number": 363,
     "date": "2026-12-15T20:32:00-05:00",
     "question": null,
     "result": "Failed",
     "vote_type": "Yea-and-Nay",
-    "legislation_type": null,
-    "legislation_number": null,
-    "legislation_url": null,
+    "legislation_type": "S",
+    "legislation_number": "4668",
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/4668",
     "source_xml": "https://clerk.house.gov/evs/2026/roll363.xml",
     "murphy_vote": "Nay",
     "voted_with_party": true,
