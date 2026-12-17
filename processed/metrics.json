@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-16T20:40:10.341758",
+  "generated_at": "2026-12-17T17:38:33.689449",
   "participation": {
-    "total_votes": 1967,
-    "participated": 1704,
-    "not_voting": 255,
+    "total_votes": 1983,
+    "participated": 1719,
+    "not_voting": 256,
     "not_found": 0,
-    "participation_rate": 86.6
+    "participation_rate": 86.7
   },
   "party_alignment": {
-    "with_party": 1610,
+    "with_party": 1625,
     "against_party": 74,
     "alignment_rate": 95.6,
     "bipartisan_votes": 74,
-    "calculable_votes": 1684
+    "calculable_votes": 1699
   },
   "votes_by_type": {
     "HR": {
-      "count": 744,
+      "count": 754,
       "recent": [
         {
           "roll": 240,
@@ -56,7 +56,7 @@
       ]
     },
     "null": {
-      "count": 680,
+      "count": 682,
       "recent": [
         {
           "roll": 320,
@@ -96,7 +96,7 @@
       ]
     },
     "HRES": {
-      "count": 389,
+      "count": 390,
       "recent": [
         {
           "roll": 296,
@@ -136,7 +136,7 @@
       ]
     },
     "S": {
-      "count": 64,
+      "count": 66,
       "recent": [
         {
           "roll": 72,
@@ -176,7 +176,7 @@
       ]
     },
     "HJRES": {
-      "count": 51,
+      "count": 52,
       "recent": [
         {
           "roll": 10,
@@ -334,8 +334,8 @@
     }
   },
   "summary": {
-    "total_votes": 1967,
-    "participation_rate": 86.6,
+    "total_votes": 1983,
+    "participation_rate": 86.7,
     "party_alignment_rate": 95.6,
     "bipartisan_votes": 74,
     "bills_sponsored": 117,

@@ -1,5 +1,5 @@
 {
-  "inconsistent_bill_count": 126,
+  "inconsistent_bill_count": 127,
   "inconsistent_bills": {
     "HR-4366": {
       "vote_count": 2,
@@ -2356,6 +2356,33 @@
         }
       ],
       "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2"
+    },
+    "HR-9237": {
+      "vote_count": 2,
+      "consistent": false,
+      "votes": [
+        {
+          "roll_number": 249,
+          "congress": 119,
+          "date": "2026-07-16T11:15:00-04:00",
+          "question": null,
+          "result": "Failed",
+          "murphy_vote": "Nay",
+          "voted_with_party": true,
+          "legislation_url": "https://www.congress.gov/bill/119/house-bill/9237"
+        },
+        {
+          "roll_number": 378,
+          "congress": 119,
+          "date": "2026-12-16T23:25:00-05:00",
+          "question": null,
+          "result": "Passed",
+          "murphy_vote": "Yea",
+          "voted_with_party": true,
+          "legislation_url": "https://www.congress.gov/bill/119/house-bill/9237"
+        }
+      ],
+      "legislation_url": "https://www.congress.gov/bill/119/house-bill/9237"
     },
     "HR-6955": {
       "vote_count": 2,
