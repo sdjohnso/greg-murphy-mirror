@@ -774,7 +774,7 @@
       "legislation_url": "https://www.congress.gov/bill/118/house-concurrent-resolution/40"
     },
     "HR-185": {
-      "vote_count": 3,
+      "vote_count": 4,
       "consistent": false,
       "votes": [
         {
@@ -801,6 +801,16 @@
           "roll_number": 333,
           "congress": 119,
           "date": "2026-12-01T18:00:00-05:00",
+          "question": null,
+          "result": "Passed",
+          "murphy_vote": "Yea",
+          "voted_with_party": true,
+          "legislation_url": "https://www.congress.gov/bill/119/house-bill/185"
+        },
+        {
+          "roll_number": 379,
+          "congress": 119,
+          "date": "2026-12-17T10:46:00-05:00",
           "question": null,
           "result": "Passed",
           "murphy_vote": "Yea",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:38:33.689449",
+  "generated_at": "2026-12-18T17:09:51.661959",
   "participation": {
     "total_votes": 1983,
     "participated": 1719,
@@ -16,7 +16,7 @@
   },
   "votes_by_type": {
     "HR": {
-      "count": 754,
+      "count": 756,
       "recent": [
         {
           "roll": 240,
@@ -56,7 +56,7 @@
       ]
     },
     "null": {
-      "count": 682,
+      "count": 680,
       "recent": [
         {
           "roll": 320,
