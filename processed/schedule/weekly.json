@@ -1,163 +1,31 @@
 {
-  "generated_at": "2026-12-20T16:01:05.782456",
-  "week_of": "2026-12-14",
+  "generated_at": "2026-12-21T20:08:27.238327",
+  "week_of": "2026-12-21",
   "days": [
     {
       "day": "Monday",
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "bills": [
         {
-          "bill_id": "H.R. 255",
-          "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+          "bill_id": "H.R. 8770",
+          "title": "SAFEGUARDS Act of 2026",
           "procedure": "suspension",
-          "sponsor": "Rep. Arrington / Veterans' Affairs Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
+          "sponsor": "Rep. Strong / Homeland Security Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8770"
         },
         {
-          "bill_id": "H.R. 11333",
-          "title": "Registration Review of Glyphosate Act of 2026",
+          "bill_id": "H.Res. 1705",
+          "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community",
           "procedure": "suspension",
-          "sponsor": "Rep. Cammack / Agriculture Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11333"
+          "sponsor": "Rep. Krishnamoorthi / Oversight and Government Reform Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1705"
         },
         {
-          "bill_id": "H.R. 2805",
-          "title": "PLAN for Broadband Act",
+          "bill_id": "H.R. 6504",
+          "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
           "procedure": "suspension",
-          "sponsor": "Rep. Walberg / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2805"
-        },
-        {
-          "bill_id": "H.R. 6207",
-          "title": "Chip EQUIP Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Lofgren / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6207"
-        },
-        {
-          "bill_id": "H.R. 11321",
-          "title": "Health Care Extenders and Improvement Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Guthrie / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11321"
-        },
-        {
-          "bill_id": "H.R. 11115",
-          "title": "Corn Ethanol Mandate Elimination Act of 2026",
-          "procedure": "suspension",
-          "sponsor": "Rep. Roy / Energy and Commerce Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11115"
-        },
-        {
-          "bill_id": "H.R. 5584",
-          "title": "LIFT AI Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Kean / Science, Space, and Technology Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584"
-        },
-        {
-          "bill_id": "H.R. 2385",
-          "title": "CREATE AI Act of 2025",
-          "procedure": "suspension",
-          "sponsor": "Rep. Obernolte / Science, Space, and Technology Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385"
-        },
-        {
-          "bill_id": "H.R. 11373",
-          "title": "SECURE 2.0 Technical Corrections Act of 2026",
-          "procedure": "suspension",
-          "sponsor": "Rep. Smith (MO",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11373"
-        }
-      ]
-    },
-    {
-      "day": "Tuesday",
-      "date": "2026-12-15",
-      "bills": [
-        {
-          "bill_id": "H.Res. 1696",
-          "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Cammack / Rules Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
-        },
-        {
-          "bill_id": "H.R. 11158",
-          "title": "Unaccompanied Children Protection and Accountability Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Higgins / Judiciary Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11158"
-        },
-        {
-          "bill_id": "H.J.Res. 152",
-          "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
-          "procedure": "suspension",
-          "sponsor": "Rep. Lee / Judiciary Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152"
-        },
-        {
-          "bill_id": "H.R. 3307",
-          "title": "Eastern Mediterranean Gateway Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Schneider / Foreign Affairs Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3307"
-        },
-        {
-          "bill_id": "H.R. 1144",
-          "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
-          "procedure": "suspension",
-          "sponsor": "Rep. Smith (NJ",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1144"
-        },
-        {
-          "bill_id": "H.R. 4931",
-          "title": "National Park System Long-Term Lease Investment Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Murphy / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4931"
-        },
-        {
-          "bill_id": "H.R. 2317",
-          "title": "",
-          "procedure": "suspension",
-          "sponsor": "",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2317"
-        },
-        {
-          "bill_id": "H.R. 2306",
-          "title": "Adams Memorial-Great American Heroes Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Moolenaar / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2306"
-        },
-        {
-          "bill_id": "H.R. 2290",
-          "title": "World War II Women's Memorial Location Act",
-          "procedure": "suspension",
-          "sponsor": "Rep. Dingell / Natural Resources Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2290"
-        },
-        {
-          "bill_id": "H.R. 3334",
-          "title": "USCP Empowerment Act of 2025",
-          "procedure": "suspension",
-          "sponsor": "Rep. Crane / House Administration Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3334"
-        },
-        {
-          "bill_id": "H.R. 11244",
-          "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-          "procedure": "rule",
-          "sponsor": "Rep. Rogers (AL",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11244"
-        },
-        {
-          "bill_id": "H.R. 11245",
-          "title": "Foreign Intelligence Accountability Act",
-          "procedure": "rule",
-          "sponsor": "Rep. Crawford / Intelligence Committee and Judiciary Committee",
-          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11245"
+          "sponsor": "Rep. Murphy / Ways and Means Committee",
+          "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6504"
         }
       ]
     }
