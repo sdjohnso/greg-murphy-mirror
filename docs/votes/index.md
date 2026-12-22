@@ -4,10 +4,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Votes** | 1983 |
+| **Total Votes** | 1986 |
 | **Participated** | 1719 |
-| **Not Voting** | 256 |
-| **Participation Rate** | 86.7% |
+| **Not Voting** | 259 |
+| **Participation Rate** | 86.6% |
 
 ## Party Alignment
 
@@ -22,7 +22,7 @@
 
 | Congress | Votes |
 |----------|-------|
-| 119th | 742 |
+| 119th | 745 |
 | 118th | 1241 |
 
 
@@ -30,10 +30,10 @@
 
 | Type | Count |
 |------|-------|
-| HR | 756 |
+| HR | 757 |
 | null | 680 |
 | HRES | 390 |
-| S | 66 |
+| S | 68 |
 | HJRES | 52 |
 | HCONRES | 27 |
 | SJRES | 11 |
