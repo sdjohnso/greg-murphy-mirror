@@ -44200,6 +44200,82 @@
   {
     "congress": 119,
     "session": 2,
+    "roll_number": 382,
+    "date": "2026-12-21T16:33:00-05:00",
+    "question": null,
+    "result": "Passed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "S",
+    "legislation_number": "6088",
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll382.xml",
+    "murphy_vote": "Not Voting",
+    "voted_with_party": null,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 166,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 52
+      },
+      {
+        "party": "Democratic",
+        "yea": 165,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 48
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 1
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
+    "roll_number": 383,
+    "date": "2026-12-21T16:41:00-05:00",
+    "question": null,
+    "result": "Failed",
+    "vote_type": "2/3 Yea-And-Nay",
+    "legislation_type": "HR",
+    "legislation_number": "6504",
+    "legislation_url": "https://www.congress.gov/bill/119/house-bill/6504",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll383.xml",
+    "murphy_vote": "Not Voting",
+    "voted_with_party": null,
+    "party_totals": [
+      {
+        "party": "Republican",
+        "yea": 167,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 51
+      },
+      {
+        "party": "Democratic",
+        "yea": 15,
+        "nay": 150,
+        "present": 0,
+        "not_voting": 48
+      },
+      {
+        "party": "Independent",
+        "yea": 0,
+        "nay": 0,
+        "present": 0,
+        "not_voting": 1
+      }
+    ]
+  },
+  {
+    "congress": 119,
+    "session": 2,
     "roll_number": 365,
     "date": "2026-12-16T22:31:00-05:00",
     "question": null,
@@ -44270,44 +44346,6 @@
         "nay": 0,
         "present": 0,
         "not_voting": 0
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
-    "roll_number": 381,
-    "date": "2026-12-21T16:26:00-05:00",
-    "question": null,
-    "result": "Failed",
-    "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": "S",
-    "legislation_number": "2440",
-    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440",
-    "source_xml": "https://clerk.house.gov/evs/2026/roll381.xml",
-    "murphy_vote": "Not Voting",
-    "voted_with_party": null,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 159,
-        "nay": 9,
-        "present": 0,
-        "not_voting": 50
-      },
-      {
-        "party": "Democratic",
-        "yea": 0,
-        "nay": 164,
-        "present": 0,
-        "not_voting": 49
-      },
-      {
-        "party": "Independent",
-        "yea": 0,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 1
       }
     ]
   },
@@ -44390,69 +44428,31 @@
   {
     "congress": 119,
     "session": 2,
-    "roll_number": 382,
-    "date": "2026-12-21T16:33:00-05:00",
-    "question": null,
-    "result": "Passed",
-    "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": "S",
-    "legislation_number": "6088",
-    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088",
-    "source_xml": "https://clerk.house.gov/evs/2026/roll382.xml",
-    "murphy_vote": "Not Voting",
-    "voted_with_party": null,
-    "party_totals": [
-      {
-        "party": "Republican",
-        "yea": 166,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 52
-      },
-      {
-        "party": "Democratic",
-        "yea": 165,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 48
-      },
-      {
-        "party": "Independent",
-        "yea": 0,
-        "nay": 0,
-        "present": 0,
-        "not_voting": 1
-      }
-    ]
-  },
-  {
-    "congress": 119,
-    "session": 2,
-    "roll_number": 383,
-    "date": "2026-12-21T16:41:00-05:00",
+    "roll_number": 381,
+    "date": "2026-12-21T16:26:00-05:00",
     "question": null,
     "result": "Failed",
     "vote_type": "2/3 Yea-And-Nay",
-    "legislation_type": "HR",
-    "legislation_number": "6504",
-    "legislation_url": "https://www.congress.gov/bill/119/house-bill/6504",
-    "source_xml": "https://clerk.house.gov/evs/2026/roll383.xml",
+    "legislation_type": "S",
+    "legislation_number": "2440",
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440",
+    "source_xml": "https://clerk.house.gov/evs/2026/roll381.xml",
     "murphy_vote": "Not Voting",
     "voted_with_party": null,
     "party_totals": [
       {
         "party": "Republican",
-        "yea": 167,
-        "nay": 0,
+        "yea": 159,
+        "nay": 9,
         "present": 0,
-        "not_voting": 51
+        "not_voting": 50
       },
       {
         "party": "Democratic",
-        "yea": 15,
-        "nay": 150,
+        "yea": 0,
+        "nay": 164,
         "present": 0,
-        "not_voting": 48
+        "not_voting": 49
       },
       {
         "party": "Independent",

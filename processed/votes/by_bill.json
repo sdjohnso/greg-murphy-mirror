@@ -14112,6 +14112,23 @@
     ],
     "legislation_url": "https://www.congress.gov/bill/119/house-bill/7273"
   },
+  "S-6088": {
+    "vote_count": 1,
+    "consistent": true,
+    "votes": [
+      {
+        "roll_number": 382,
+        "congress": 119,
+        "date": "2026-12-21T16:33:00-05:00",
+        "question": null,
+        "result": "Passed",
+        "murphy_vote": "Not Voting",
+        "voted_with_party": null,
+        "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088"
+      }
+    ],
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088"
+  },
   "S-1353": {
     "vote_count": 1,
     "consistent": true,
@@ -14128,23 +14145,6 @@
       }
     ],
     "legislation_url": "https://www.congress.gov/bill/119/senate-bill/1353"
-  },
-  "S-2440": {
-    "vote_count": 1,
-    "consistent": true,
-    "votes": [
-      {
-        "roll_number": 381,
-        "congress": 119,
-        "date": "2026-12-21T16:26:00-05:00",
-        "question": null,
-        "result": "Failed",
-        "murphy_vote": "Not Voting",
-        "voted_with_party": null,
-        "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440"
-      }
-    ],
-    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440"
   },
   "HR-8730": {
     "vote_count": 1,
@@ -14163,22 +14163,22 @@
     ],
     "legislation_url": "https://www.congress.gov/bill/119/house-bill/8730"
   },
-  "S-6088": {
+  "S-2440": {
     "vote_count": 1,
     "consistent": true,
     "votes": [
       {
-        "roll_number": 382,
+        "roll_number": 381,
         "congress": 119,
-        "date": "2026-12-21T16:33:00-05:00",
+        "date": "2026-12-21T16:26:00-05:00",
         "question": null,
-        "result": "Passed",
+        "result": "Failed",
         "murphy_vote": "Not Voting",
         "voted_with_party": null,
-        "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088"
+        "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440"
       }
     ],
-    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/6088"
+    "legislation_url": "https://www.congress.gov/bill/119/senate-bill/2440"
   },
   "HR-3391": {
     "vote_count": 1,
